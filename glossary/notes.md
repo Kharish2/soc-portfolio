@@ -1,1 +1,57 @@
 // Glossary
+## Day 1: Networking basics
+
+- IP address: A number that identifies a device on a network, like a home address. It can change when you join a different network.
+- Private IP: An IP like 192.168.x.x or 10.x.x.x that works only inside a network, not on the internet.
+- Public IP: The IP the internet sees. My router has it, and all my devices share it.
+- IPv4 and IPv6: Two styles of IP address. IPv4 is short (192.168.1.1). IPv6 is long, with colons.
+- MAC address: The hardware address of the network card, used inside the local network. Media Access Control.
+- ARP: Address Resolution Protocol. It finds the MAC address for an IP address inside my own network.
+- ARP table: The list of IP-to-MAC matches my laptop learned. I can see it with arp -a.
+- Dynamic and static entry: A dynamic entry is learned automatically and expires. A static entry is fixed and stays.
+- Unicast, multicast, broadcast: Unicast is to one device. Multicast is to a group. Broadcast is to everyone on the network.
+- Port: A number that tells which program or service on a device should get the data. For example 80, 443, 53, 22.
+- TCP and UDP: TCP is reliable and checks that data arrived. UDP is faster and does not check.
+- Three-way handshake: How TCP starts a connection: SYN, SYN-ACK, ACK.
+- Subnet and mask: A subnet is a smaller group of IPs in a network. 255.255.255.0 is /24 and gives 254 usable addresses.
+- Default gateway: The router address, the door from my network to other networks.
+- NAT: The router swaps my private IP for its public IP when I go to the internet.
+- Hop and tracert: A hop is one router on the path. The tracert command shows each hop to a destination.
+
+## Day 3: Windows, logs and Active Directory
+
+- Process: Any program that is running now, for example chrome.exe.
+- Service: A program that runs in the background with no window, often starting at boot.
+- Parent and child process: A process started by another one. Word starting PowerShell is suspicious.
+- Persistence: How an attacker comes back after a restart, using services, scheduled tasks or registry Run keys.
+- Registry: A Windows database of settings. Some keys can start programs at login.
+- Event ID: A number that tells what kind of event was written in the Windows log.
+- 4624 and 4625: 4624 is a successful login. 4625 is a failed login.
+- 7045: A new service was installed.
+- Logon type: How the login happened. 2 is at the laptop, 3 is over the network, 5 is a service, 7 is unlock, 10 is remote desktop.
+- Computer account: An account name ending with $. It is the computer itself, not a person.
+- Brute force: Many password guesses on one account.
+- Password spray: One or few passwords tried on many accounts.
+- Lateral movement: The attacker moving from one machine to other machines inside the network.
+- Active Directory (AD): The company's central list of users, computers and rules.
+- Domain controller (DC): The server that holds AD and checks the logins.
+- Kerberos: A ticket system. I log in once, then use tickets, so my password is not sent again and again.
+- TGT: The first ticket, given after login. It is used to ask for tickets to other services.
+- Pass-the-hash, Kerberoasting, Golden Ticket: Attacks on passwords and tickets. I only know the names for now.
+
+
+## Day 4: DNS, DHCP and HTTPS
+
+- DNS: DNS is a system that has the details of the IP address of any specific domain. The IP can be IPv4 or IPv6.
+- A and AAAA record: DNS has different record types based on the type of address. A is for IPv4 and AAAA is for IPv6.
+- MX record: MX record tells which server receives the mail for a domain.
+- TTL: TTL tells for how much time the answer (the domain and its IP address) will be remembered.
+- Cache: Cache is a temporary memory that stores data for a few minutes.
+- DHCP: DHCP is a system which assigns IP addresses to devices within the network.
+- Lease: A device borrows an IP address for a fixed time.
+- DORA: DORA is the four stages of DHCP: Discover, Offer, Request, Acknowledge.
+- HTTPS: HTTPS is Hypertext Transfer Protocol Secure. It helps keep the website secure, because the whole data flow between the endpoint and the server is encrypted.
+- TLS: TLS is Transport Layer Security. It is an encryption technique for safer communication.
+- Certificate: A certificate is like an ID for the website, issued by a trusted authority.
+- C2: C2 is Command and Control. It is the attacker's server, and the infected laptop communicates with it so the attacker can take control of the laptop.
+- DGA: DGA is Domain Generation Algorithm. Malware uses it to make many random domain names. The attacker registers only a few of them, and the malware keeps trying the names until one works to reach the C2 server.
