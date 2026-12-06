@@ -55,3 +55,18 @@
 - Certificate: A certificate is like an ID for the website, issued by a trusted authority.
 - C2: C2 is Command and Control. It is the attacker's server, and the infected laptop communicates with it so the attacker can take control of the laptop.
 - DGA: DGA is Domain Generation Algorithm. Malware uses it to make many random domain names. The attacker registers only a few of them, and the malware keeps trying the names until one works to reach the C2 server.
+
+## Day 5: Security fundamentals and attacks
+
+- CIA: CIA is Confidentiality, Integrity and Availability. These are the three most important goals of security. If any one of them is compromised, security is breached.
+- Vulnerability: A vulnerability is a weakness in a system that an attacker can exploit to get into the system.
+- Risk: Risk is how likely it is that a threat uses a vulnerability, and how bad the damage would be.
+- IOC: IOC is Indicator of Compromise. It is a clue that a system may be hacked, like a bad IP, a bad domain or a file hash.
+- Phishing: Phishing is an attack where a fake email or message tricks the user into clicking a link, opening a file or giving a password. The file may contain malware.
+- Ransomware: Ransomware attacks our system, locks it and asks for money. Availability is lost here.
+- Worm: A worm is a malware that enters our system without anyone's help and spreads inside the network.
+- Trojan: A trojan is a malware that comes in a file that looks valid but is bad inside.
+- Brute force: Brute force is when many login attempts are made on one user ID.
+- Password spray: Password spray is when the same password (or a few common ones) is tried on many user IDs.
+- Kill chain: The kill chain is the steps of an attack. The earlier we break the chain, the safer our system is.
+- MITRE ATT&CK: MITRE ATT&CK is a public website that lists how attackers work. It describes an attack with TTP: Tactics (the why, or goal), Techniques (the how) and Procedures (the exact implementation, like the commands, tools and malware used).
