@@ -30,3 +30,29 @@ I do not isolate the laptop before I confirm.
 
 ## What I learned today
 DNS and DHCP are clues, not proof. Random-looking names can also be normal, for example Chrome does it at startup, so I confirm before raising an alarm. Malware usually connects outward to its C2 server, because inbound traffic is blocked by NAT and the firewall.
+
+
+# Phishing red flags (Day 5)
+
+## What phishing is
+Phishing is a fake email or message that tricks the user into clicking a link, opening a file or giving a password.
+
+## Red flags I found in a spam email
+1. campx.info@rupee122
+2. Dear HARISH,
+
+We hope you are doing well.
+
+Thank you for successfully repaying your previous loan with Rupee112. We truly value the trust you placed in us and your timely repayment.
+
+As an existing customer, you can apply again quickly, with most of your details already on record. Whenever you need funds, you can check your eligibility and apply using the link below:
+the process is simple and takes only a few minutes.
+3. Link that appears odd.
+## Where it fits in the attac
+Phishing is the delivery step of the kill chain. In ATT&CK it is Initial Access, T1566.
+
+## What I would do as an L1 analyst
+1. Do not click anything.
+2. Check the sender and the links (VirusTotal for the URL).
+3. Check if other users got the same email.
+4. If it is bad, block the sender and report it to the team.
