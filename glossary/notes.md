@@ -70,3 +70,42 @@
 - Password spray: Password spray is when the same password (or a few common ones) is tried on many user IDs.
 - Kill chain: The kill chain is the steps of an attack. The earlier we break the chain, the safer our system is.
 - MITRE ATT&CK: MITRE ATT&CK is a public website that lists how attackers work. It describes an attack with TTP: Tactics (the why, or goal), Techniques (the how) and Procedures (the exact implementation, like the commands, tools and malware used).
+
+## Day 6 - Network security tools
+
+- **Firewall** - allows or blocks traffic using rules (source, destination, port). The last rule is usually "deny all".
+- **Stateless firewall** - checks every packet alone and does not remember connections.
+- **Stateful firewall** - remembers active connections, so replies to allowed requests come back in.
+- **NGFW (Next-Generation Firewall)** - a stateful firewall that also understands applications, inspects TLS and has IPS built in.
+- **Proxy** - a middleman between users and the internet. Its logs show who visited what.
+- **Forward proxy** - sits in front of users and filters their outbound web requests.
+- **Reverse proxy** - sits in front of web servers. It ends TLS, shares the load and can run a WAF.
+- **VPN (Virtual Private Network)** - an encrypted tunnel so staff can reach the company network from outside.
+- **MFA (Multi-Factor Authentication)** - two or more proofs to log in, like a password plus a phone code.
+- **MFA fatigue** - the attacker spams approval requests hoping the user taps yes.
+- **Impossible travel** - the same account logs in from two far places in too short a time. The account is probably stolen.
+- **SSO (Single Sign-On)** - log in once and open many apps. It should always come with MFA.
+- **ZTNA (Zero Trust Network Access)** - "never trust, always verify". You get one app only, after identity and device checks.
+- **VDI (Virtual Desktop Infrastructure)** - your desktop runs on a company server, so data stays off your device.
+- **IDS (Intrusion Detection System)** - watches traffic and raises an alert. It does not block.
+- **IPS (Intrusion Prevention System)** - sits in the path, raises the alert and blocks the traffic.
+- **WAF (Web Application Firewall)** - a firewall that reads inside web requests to stop SQL injection and XSS.
+- **DMZ (Demilitarized Zone)** - a separate zone for public servers, so a hacked web server does not give access to the internal network.
+- **VLAN (Virtual LAN)** - splits one physical network into separate virtual networks. It limits how far ransomware spreads.
+- **Flat network** - a network with no VLANs, so one infected device can reach everything.
+- **IAM (Identity and Access Management)** - controls who you are and what you are allowed to do.
+- **PAM (Privileged Access Management)** - protects admin accounts with a vault, approval, time-limited access and session recording.
+
+## Day 7 - WannaCry and revision
+
+- **Worm** - malware that spreads by itself, with no user click.
+- **SMB (Server Message Block)** - the Windows file-sharing protocol. It runs over TCP port 445.
+- **SMBv1** - the old version of SMB. It had a flaw that WannaCry used.
+- **EternalBlue** - the exploit for the SMBv1 flaw. Microsoft's patch is MS17-010.
+- **Port 445** - the file-sharing door. Block it at the firewall where it is not needed.
+- **Kill switch** - a check in the malware's code that makes it stop. WannaCry stopped when its strange domain answered.
+- **Sinkhole** - a server that answers for a malicious domain, so researchers can stop or watch the malware.
+- **Persistence** - keeping access after a reboot, for example with a new service, scheduled task or Run key.
+- **DGA (Domain Generation Algorithm)** - malware makes many random domains until one is active. That one is the C2.
+- **Segmentation** - splitting a network into parts, so an infection stays small.
+- **Isolate (a host)** - cut the laptop off the network without powering it off, so it cannot spread and the evidence stays.
