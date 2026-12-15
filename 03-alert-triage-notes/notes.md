@@ -56,3 +56,25 @@ Phishing is the delivery step of the kill chain. In ATT&CK it is Initial Access,
 2. Check the sender and the links (VirusTotal for the URL).
 3. Check if other users got the same email.
 4. If it is bad, block the sender and report it to the team.
+
+# Phishing red flags: reading an email header
+
+Sample email only. All names and IPs are fictional.
+
+## The header
+Authentication-Results: spf=fail; dkim=none; dmarc=fail (p=reject)
+From: support@bank.example
+Reply-To: helpdesk@secure-login.example
+
+## What I checked
+1. SPF fail: the sending IP is not on the bank's approved list.
+2. DKIM none: the email has no signature.
+3. DMARC fail with p=reject: the receiver should refuse it.
+4. Reply-To domain differs from From: replies go to the attacker.
+5. Urgent subject: "verify your account now".
+
+## Verdict
+Phishing.
+
+## What I would do as L1
+Block the sender and domain, search for other recipients, and report it to L2.
