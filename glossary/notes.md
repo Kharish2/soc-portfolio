@@ -109,3 +109,22 @@
 - **DGA (Domain Generation Algorithm)** - malware makes many random domains until one is active. That one is the C2.
 - **Segmentation** - splitting a network into parts, so an infection stays small.
 - **Isolate (a host)** - cut the laptop off the network without powering it off, so it cannot spread and the evidence stays.
+
+  ## Day 8
+- **Credential stuffing:** trying passwords leaked from one site on other sites.
+- **MFA (Multi-Factor Authentication):** a second proof after the password. Weakest to strongest: SMS, app code, push, FIDO2 hardware key.
+- **FIDO2 (Fast IDentity Online 2):** the standard behind phishing-resistant hardware security keys.
+- **Stale account:** an old account nobody uses. Nobody watches it, so attackers like it.
+- **SPF (Sender Policy Framework):** a DNS TXT list of servers allowed to send email for a domain.
+- **DKIM (DomainKeys Identified Mail):** a digital signature on an email, checked with a public key in DNS.
+- **DMARC (Domain-based Message Authentication, Reporting and Conformance):** needs SPF or DKIM to pass and align with the From domain. Policy: none, quarantine or reject.
+
+## Day 9
+- **Vulnerability:** a weakness in software.
+- **Patch:** an update that fixes the weakness.
+- **Patch Tuesday:** Microsoft's monthly patch day, the second Tuesday.
+- **CVE (Common Vulnerabilities and Exposures):** a public ID for one flaw.
+- **CVSS (Common Vulnerability Scoring System):** a 0 to 10 score for how bad a flaw is.
+- **Zero-day:** a flaw attackers use before a patch exists.
+- **Brute force:** guessing passwords again and again.
+- **Persistence:** a way for the attacker to stay in after a reboot, for example a new service (7045, T1543.003).
