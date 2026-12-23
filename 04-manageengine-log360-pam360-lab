@@ -1,1 +1,0 @@
-Hands-on home lab using ManageEngine Log360 and PAM360 on Windows (DESKTOP-AIE78BI). Demonstrates Windows Security event triage (Event IDs 4624, 4625, 4732), privileged credential vaulting, live remote password rotation vs. vault drift, and Resource Audit analysis.
